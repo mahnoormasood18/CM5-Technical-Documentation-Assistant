@@ -1,0 +1,34 @@
+{
+    "document": {
+        "filename": "cm5_datasheet.pdf",
+        "file_path": "D:\\CM5_Technical_Documentation_Assistant\\data\\cm5_datasheet.pdf",
+        "file_size_mb": 7.35,
+        "total_pages": 38,
+        "title": "Raspberry Pi Compute Module 5",
+        "author": "",
+        "subject": "",
+        "creator": "Typst 0.14.2",
+        "sha256": "47f4eada50a7e0cf4807ecb60a02774b9c151739e2d2b4df1c5315ac7ff21f92"
+    },
+    "summary": {
+        "total_pages": 38,
+        "processed_pages": 38,
+        "text_pages": 38,
+        "pages_without_text": [],
+        "section_count": 214,
+        "text_chunk_count": 106,
+        "table_count": 39,
+        "table_statuses": {
+            "extracted": 28,
+            "needs_review": 11
+        },
+        "figure_count": 5,
+        "figure_render_failures": [],
+        "embedded_image_count": 4,
+        "warning_count": 0,
+        "figures_requiring_review": [],
+        "warnings": [],
+        "complete": true
+    },
+    "extraction_version": "2.0"
+}

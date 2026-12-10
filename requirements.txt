@@ -1,0 +1,35 @@
+
+# LangGraph and LangChain
+langgraph
+langchain
+langchain-core
+langchain-openai
+
+# Vector database and embeddings
+chromadb
+sentence-transformers
+
+# PostgreSQL and LangGraph persistence
+psycopg[binary,pool]
+langgraph-checkpoint-postgres
+
+# PDF processing
+pymupdf
+pdfplumber
+camelot-py[base]
+
+# Application and configuration
+streamlit
+python-dotenv
+pydantic
+
+# Utilities
+pandas
+numpy
+Pillow
+
+# Testing
+pytest
+
+
+rank-bm25

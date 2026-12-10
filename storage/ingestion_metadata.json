@@ -1,0 +1,1238 @@
+{
+    "pdf": {
+        "filename": "cm5_datasheet.pdf",
+        "total_pages": 38,
+        "file_size_mb": 7.35,
+        "title": "Raspberry Pi Compute Module 5",
+        "author": ""
+    },
+    "page_count": 38,
+    "word_count": 19793,
+    "sections": [
+        {
+            "section_number": "1.",
+            "title": "Introduction",
+            "page": 5
+        },
+        {
+            "section_number": "1.1.",
+            "title": "Connectors",
+            "page": 5
+        },
+        {
+            "section_number": "1.2.",
+            "title": "Compatibility",
+            "page": 5
+        },
+        {
+            "section_number": "1.3.",
+            "title": "Features",
+            "page": 6
+        },
+        {
+            "section_number": "2.",
+            "title": "Interfaces",
+            "page": 7
+        },
+        {
+            "section_number": "2.1.",
+            "title": "Wireless",
+            "page": 7
+        },
+        {
+            "section_number": "2.1.1.",
+            "title": "Wi‍-‍Fi disable (WL_nDisable)",
+            "page": 7
+        },
+        {
+            "section_number": "2.1.2.",
+            "title": "Bluetooth disable (BT_nDisable)",
+            "page": 7
+        },
+        {
+            "section_number": "2.2.",
+            "title": "Ethernet",
+            "page": 8
+        },
+        {
+            "section_number": "2.2.1.",
+            "title": "Connector and design guidance",
+            "page": 8
+        },
+        {
+            "section_number": "2.2.2.",
+            "title": "Status LEDs and sync output",
+            "page": 8
+        },
+        {
+            "section_number": "2.3.",
+            "title": "PCIe Gen 2",
+            "page": 9
+        },
+        {
+            "section_number": "2.3.1.",
+            "title": "Routing guidance",
+            "page": 9
+        },
+        {
+            "section_number": "2.3.2.",
+            "title": "Required signals",
+            "page": 9
+        },
+        {
+            "section_number": "2.4.",
+            "title": "USB interfaces",
+            "page": 9
+        },
+        {
+            "section_number": "2.4.1.",
+            "title": "USB 3.0 (SuperSpeed)",
+            "page": 9
+        },
+        {
+            "section_number": "2.4.2.",
+            "title": "USB 2.0 (High-Speed)",
+            "page": 9
+        },
+        {
+            "section_number": "2.5.",
+            "title": "Video and display interfaces",
+            "page": 10
+        },
+        {
+            "section_number": "2.5.1.",
+            "title": "Dual HDMI 2.0",
+            "page": 10
+        },
+        {
+            "section_number": "2.5.2.",
+            "title": "MIPI (CSI and DSI)",
+            "page": 10
+        },
+        {
+            "section_number": "2.6.",
+            "title": "I2C interfaces",
+            "page": 11
+        },
+        {
+            "section_number": "2.6.1.",
+            "title": "MIPI I2C bus (SDA0 and SCL0)",
+            "page": 11
+        },
+        {
+            "section_number": "2.6.2.",
+            "title": "HAT EEPROM identification I2C bus (ID_SD and ID_SC)",
+            "page": 11
+        },
+        {
+            "section_number": "2.7.",
+            "title": "SDIO (CM5Lite only)",
+            "page": 11
+        },
+        {
+            "section_number": "2.8.",
+            "title": "Debug UART",
+            "page": 12
+        },
+        {
+            "section_number": "2.9.",
+            "title": "GPIO",
+            "page": 12
+        },
+        {
+            "section_number": "2.9.1.",
+            "title": "Alternative function assignments",
+            "page": 12
+        },
+        {
+            "section_number": "29",
+            "title": "I2C4_SCL                             VBUS_OC        SYS_RIO1[1]   PROC_RIO1[1]",
+            "page": 13
+        },
+        {
+            "section_number": "34",
+            "title": "PWM1[2]       GPCLK[3]    VBUS_EN     I2C4_SDA       AUDIO_IN_CLK   SYS_RIO2[0]   PROC_RIO2[0]",
+            "page": 13
+        },
+        {
+            "section_number": "35",
+            "title": "PWM1[0]    VBUS_OC     I2C4_SCL       AUDIO_IN_DAT0  SYS_RIO2[1]   PROC_RIO2[1]",
+            "page": 13
+        },
+        {
+            "section_number": "38",
+            "title": "I2C6_SDA                        SYS_RIO2[4]   PROC_RIO2[4]",
+            "page": 13
+        },
+        {
+            "section_number": "39",
+            "title": "I2C6_SCL                        SYS_RIO2[5]   PROC_RIO2[5]",
+            "page": 13
+        },
+        {
+            "section_number": "42",
+            "title": "GPCLK[5]                 VBUS_EN                                      SYS_RIO2[8]   PROC_RIO2[8]",
+            "page": 13
+        },
+        {
+            "section_number": "2.9.2.",
+            "title": "Alternative GPIO functions",
+            "page": 13
+        },
+        {
+            "section_number": "2.9.3.",
+            "title": "Camera GPIOs (CAM_GPIO)",
+            "page": 14
+        },
+        {
+            "section_number": "2.10.",
+            "title": "Status LEDs (LED_nACT and LED_nPWR)",
+            "page": 14
+        },
+        {
+            "section_number": "2.11.",
+            "title": "Fan control (Fan_PWM and Fan_Tacho)",
+            "page": 14
+        },
+        {
+            "section_number": "2.12.",
+            "title": "Power management and control",
+            "page": 14
+        },
+        {
+            "section_number": "2.12.1.",
+            "title": "USB-C signals (CC0 and CC1)",
+            "page": 14
+        },
+        {
+            "section_number": "2.12.2.",
+            "title": "System control signals (PMIC_EN, PWR_BUT,VBAT, nRPI_BOOT, and",
+            "page": 15
+        },
+        {
+            "section_number": "3.",
+            "title": "Power",
+            "page": 16
+        },
+        {
+            "section_number": "3.1.",
+            "title": "Power-up sequencing",
+            "page": 16
+        },
+        {
+            "section_number": "2.",
+            "title": "PMIC_EN rises",
+            "page": 16
+        },
+        {
+            "section_number": "3.",
+            "title": "CM5_+3.3V rises",
+            "page": 16
+        },
+        {
+            "section_number": "4.",
+            "title": "CM5_+1.8V rises at least 1 ms after CM5_+3.3V",
+            "page": 16
+        },
+        {
+            "section_number": "3.2.",
+            "title": "Power-down sequencing",
+            "page": 16
+        },
+        {
+            "section_number": "3.3.",
+            "title": "Power consumption",
+            "page": 16
+        },
+        {
+            "section_number": "3.4.",
+            "title": "Regulator outputs",
+            "page": 16
+        },
+        {
+            "section_number": "4.",
+            "title": "Specifications",
+            "page": 17
+        },
+        {
+            "section_number": "4.1.",
+            "title": "Mechanical specifications",
+            "page": 17
+        },
+        {
+            "section_number": "4.1.1.",
+            "title": "PCB dimensions",
+            "page": 17
+        },
+        {
+            "section_number": "4.1.2.",
+            "title": "Wireless antenna",
+            "page": 18
+        },
+        {
+            "section_number": "4.2.",
+            "title": "Pinout",
+            "page": 18
+        },
+        {
+            "section_number": "1",
+            "title": "GND               Ground (0 V)",
+            "page": 18
+        },
+        {
+            "section_number": "2",
+            "title": "GND               Ground (0 V)",
+            "page": 18
+        },
+        {
+            "section_number": "3",
+            "title": "Ethernet_Pair3_P    Ethernet pair 3 positive (connect to transformer or MagJack)",
+            "page": 18
+        },
+        {
+            "section_number": "4",
+            "title": "Ethernet_Pair1_P    Ethernet pair 1 positive (connect to transformer or MagJack)",
+            "page": 18
+        },
+        {
+            "section_number": "5",
+            "title": "Ethernet_Pair3_N    Ethernet pair 3 negative (connect to transformer or MagJack)",
+            "page": 18
+        },
+        {
+            "section_number": "6",
+            "title": "Ethernet_Pair1_N    Ethernet pair 1 negative (connect to transformer or MagJack)",
+            "page": 18
+        },
+        {
+            "section_number": "7",
+            "title": "GND               Ground (0 V)",
+            "page": 18
+        },
+        {
+            "section_number": "8",
+            "title": "GND               Ground (0 V)",
+            "page": 18
+        },
+        {
+            "section_number": "9",
+            "title": "Ethernet_Pair2_N    Ethernet pair 2 negative (connect to transformer or MagJack)",
+            "page": 18
+        },
+        {
+            "section_number": "10",
+            "title": "Ethernet_Pair0_N    Ethernet pair 0 negative (connect to transformer or MagJack)",
+            "page": 18
+        },
+        {
+            "section_number": "11",
+            "title": "Ethernet_Pair2_P    Ethernet pair 2 positive (connect to transformer or MagJack)",
+            "page": 18
+        },
+        {
+            "section_number": "12",
+            "title": "Ethernet_Pair0_P    Ethernet pair 0 positive (connect to transformer or MagJack)",
+            "page": 18
+        },
+        {
+            "section_number": "13",
+            "title": "GND               Ground (0 V)",
+            "page": 18
+        },
+        {
+            "section_number": "14",
+            "title": "GND               Ground (0 V)",
+            "page": 18
+        },
+        {
+            "section_number": "16",
+            "title": "Fan_Tacho          Fan Tacho input pin internally pulled up with a 1.8 kΩ to CM5_3.3V",
+            "page": 18
+        },
+        {
+            "section_number": "19",
+            "title": "Fan_PWM           Open drain output",
+            "page": 18
+        },
+        {
+            "section_number": "22",
+            "title": "GND               Ground (0 V)",
+            "page": 19
+        },
+        {
+            "section_number": "23",
+            "title": "GND               Ground (0 V)",
+            "page": 19
+        },
+        {
+            "section_number": "32",
+            "title": "GND               Ground (0 V)",
+            "page": 19
+        },
+        {
+            "section_number": "33",
+            "title": "GND               Ground (0 V)",
+            "page": 19
+        },
+        {
+            "section_number": "42",
+            "title": "GND               Ground (0 V)",
+            "page": 19
+        },
+        {
+            "section_number": "43",
+            "title": "GND               Ground (0 V)",
+            "page": 19
+        },
+        {
+            "section_number": "52",
+            "title": "GND               Ground (0 V)",
+            "page": 19
+        },
+        {
+            "section_number": "53",
+            "title": "GND               Ground (0 V)",
+            "page": 19
+        },
+        {
+            "section_number": "57",
+            "title": "SD_CLK           SD card clock signal (only available on CM5Lite)",
+            "page": 19
+        },
+        {
+            "section_number": "59",
+            "title": "GND               Ground (0 V)",
+            "page": 20
+        },
+        {
+            "section_number": "60",
+            "title": "GND               Ground (0 V)",
+            "page": 20
+        },
+        {
+            "section_number": "61",
+            "title": "SD_DAT3          SD card/eMMC Data3 signal (only available on CM5Lite)",
+            "page": 20
+        },
+        {
+            "section_number": "62",
+            "title": "SD_CMD           SD card/eMMC Command signal (only available on CM5Lite)",
+            "page": 20
+        },
+        {
+            "section_number": "63",
+            "title": "SD_DAT0          SD card/eMMC Data0 signal (only available on CM5Lite)",
+            "page": 20
+        },
+        {
+            "section_number": "64",
+            "title": "SD_DAT5          SD card/eMMC Data5 signal (only available on CM5Lite)",
+            "page": 20
+        },
+        {
+            "section_number": "65",
+            "title": "GND               Ground (0 V)",
+            "page": 20
+        },
+        {
+            "section_number": "66",
+            "title": "GND               Ground (0 V)",
+            "page": 20
+        },
+        {
+            "section_number": "67",
+            "title": "SD_DAT1          SD card/eMMC Data1 signal (only available on CM5Lite)",
+            "page": 20
+        },
+        {
+            "section_number": "68",
+            "title": "SD_DAT4          SD card/eMMC Data4 signal (only available on CM5Lite)",
+            "page": 20
+        },
+        {
+            "section_number": "69",
+            "title": "SD_DAT2          SD card/eMMC Data2 signal (only available on CM5Lite)",
+            "page": 20
+        },
+        {
+            "section_number": "70",
+            "title": "SD_DAT7          SD card/eMMC Data7 signal (only available on CM5Lite)",
+            "page": 20
+        },
+        {
+            "section_number": "71",
+            "title": "GND               Ground (0 V)",
+            "page": 20
+        },
+        {
+            "section_number": "72",
+            "title": "SD_DAT6          SD card/eMMC Data6 signal (only available on CM5Lite)",
+            "page": 20
+        },
+        {
+            "section_number": "74",
+            "title": "GND               Ground (0 V)",
+            "page": 20
+        },
+        {
+            "section_number": "76",
+            "title": "VBAT             RTC battery input 2.5 V to 3.5 V; typically 3 V",
+            "page": 20
+        },
+        {
+            "section_number": "94",
+            "title": "CC1             USB PSU PD signal; wire to a USB-C connector to enable 5 A at 5 V negotiation.",
+            "page": 21
+        },
+        {
+            "section_number": "96",
+            "title": "CC2             USB PSU PD signal; wire to a USB-C connector to enable 5 A at 5 V negotiation.",
+            "page": 21
+        },
+        {
+            "section_number": "97",
+            "title": "CAM_GPIO0           3.3 V signal: can be a GPIO (GPIO34) or part of the bus with pin 100",
+            "page": 21
+        },
+        {
+            "section_number": "98",
+            "title": "GND               Ground (0 V)",
+            "page": 21
+        },
+        {
+            "section_number": "99",
+            "title": "PMIC_Enable          Input; drive low to power off CM5 internally pulled up with a 100 kΩ to 5 V",
+            "page": 21
+        },
+        {
+            "section_number": "100",
+            "title": "CAM_GPIO1           3.3 V signal (GPIO35): internally pulled up with 15 kΩ to CM5_3.3V",
+            "page": 21
+        },
+        {
+            "section_number": "103",
+            "title": "USB_N           USB 2.0 D-",
+            "page": 21
+        },
+        {
+            "section_number": "105",
+            "title": "USB_P           USB 2.0 D+",
+            "page": 21
+        },
+        {
+            "section_number": "107",
+            "title": "GND               Ground (0 V)",
+            "page": 21
+        },
+        {
+            "section_number": "108",
+            "title": "GND               Ground (0 V)",
+            "page": 21
+        },
+        {
+            "section_number": "109",
+            "title": "PCIe_nRST          Output (3.3 V signal): PCIe reset active-low",
+            "page": 21
+        },
+        {
+            "section_number": "110",
+            "title": "PCIe_CLK_P         PCIe clock-out positive (100 MHz)",
+            "page": 21
+        },
+        {
+            "section_number": "112",
+            "title": "PCIe_CLK_N         PCIe clock out negative (100 MHz)",
+            "page": 21
+        },
+        {
+            "section_number": "113",
+            "title": "GND               Ground (0 V)",
+            "page": 21
+        },
+        {
+            "section_number": "114",
+            "title": "GND               Ground (0 V)",
+            "page": 21
+        },
+        {
+            "section_number": "115",
+            "title": "MIPI0_D0_N         MIPI0 D0 negative",
+            "page": 21
+        },
+        {
+            "section_number": "116",
+            "title": "PCIe_RX_P           Input PCIe GEN 2 RX positive NB external AC coupling capacitor required",
+            "page": 21
+        },
+        {
+            "section_number": "117",
+            "title": "MIPI0_D0_P         MIPI0 D0 positive",
+            "page": 21
+        },
+        {
+            "section_number": "118",
+            "title": "PCIe_RX_N           Input PCIe GEN 2 RX negative NB external AC coupling capacitor required",
+            "page": 21
+        },
+        {
+            "section_number": "119",
+            "title": "GND               Ground (0 V)",
+            "page": 21
+        },
+        {
+            "section_number": "120",
+            "title": "GND               Ground (0 V)",
+            "page": 21
+        },
+        {
+            "section_number": "121",
+            "title": "MIPI0_D1_N         MIPI0 D1 negative",
+            "page": 21
+        },
+        {
+            "section_number": "122",
+            "title": "PCIe_TX_P          Output PCIe GEN 2 TX positive NB AC coupling capacitor included on CM5",
+            "page": 21
+        },
+        {
+            "section_number": "123",
+            "title": "MIPI0_D1_P         MIPI0 D1 positive",
+            "page": 21
+        },
+        {
+            "section_number": "124",
+            "title": "PCIe_TX_N          Output PCIe GEN 2 TX positive NB AC coupling capacitor included on CM5",
+            "page": 21
+        },
+        {
+            "section_number": "125",
+            "title": "GND               Ground (0 V)",
+            "page": 21
+        },
+        {
+            "section_number": "126",
+            "title": "GND               Ground (0 V)",
+            "page": 21
+        },
+        {
+            "section_number": "127",
+            "title": "MIPI0_C_N          MIPI0 clock negative",
+            "page": 21
+        },
+        {
+            "section_number": "128",
+            "title": "USB3-0-RX_N       USB 3.0 port 0 RX input negative",
+            "page": 21
+        },
+        {
+            "section_number": "129",
+            "title": "MIPI0_C_P          MIPI0 clock positive",
+            "page": 21
+        },
+        {
+            "section_number": "130",
+            "title": "USB3-0-RX_P       USB 3.0 port 0 RX input positive",
+            "page": 21
+        },
+        {
+            "section_number": "131",
+            "title": "GND               Ground (0 V)",
+            "page": 21
+        },
+        {
+            "section_number": "132",
+            "title": "GND               Ground (0 V)",
+            "page": 22
+        },
+        {
+            "section_number": "133",
+            "title": "MIPI0_D2_N         MIPI0 D2 negative",
+            "page": 22
+        },
+        {
+            "section_number": "134",
+            "title": "USB3-0-DP        USB 3.0 port 0 DP",
+            "page": 22
+        },
+        {
+            "section_number": "135",
+            "title": "MIPI0_D2_P         MIPI0 D2 positive",
+            "page": 22
+        },
+        {
+            "section_number": "136",
+            "title": "USB3-0-DM        USB 3.0 port 0 DM",
+            "page": 22
+        },
+        {
+            "section_number": "137",
+            "title": "GND               Ground (0 V)",
+            "page": 22
+        },
+        {
+            "section_number": "138",
+            "title": "GND               Ground (0 V)",
+            "page": 22
+        },
+        {
+            "section_number": "139",
+            "title": "MIPI0_D3_N         MIPI0 D3 negative",
+            "page": 22
+        },
+        {
+            "section_number": "140",
+            "title": "USB3-0-TX_N       USB 3.0 port 0 TX output negative NB AC coupling capacitor included on CM5",
+            "page": 22
+        },
+        {
+            "section_number": "141",
+            "title": "MIPI0_D3_P         MIPI0 D3 positive",
+            "page": 22
+        },
+        {
+            "section_number": "142",
+            "title": "USB3-0-TX_P       USB 3.0 port 0 TX output positive NB AC coupling capacitor included on CM5",
+            "page": 22
+        },
+        {
+            "section_number": "144",
+            "title": "GND               Ground (0 V)",
+            "page": 22
+        },
+        {
+            "section_number": "146",
+            "title": "HDMI1_TX2_P        Output HDMI1 TX2 positive",
+            "page": 22
+        },
+        {
+            "section_number": "148",
+            "title": "HDMI1_TX2_N        Output HDMI1 TX2 negative",
+            "page": 22
+        },
+        {
+            "section_number": "150",
+            "title": "GND               Ground (0 V)",
+            "page": 22
+        },
+        {
+            "section_number": "152",
+            "title": "HDMI1_TX1_P        Output HDMI1 TX1 positive",
+            "page": 22
+        },
+        {
+            "section_number": "154",
+            "title": "HDMI1_TX1_N        Output HDMI1 TX1 negative",
+            "page": 22
+        },
+        {
+            "section_number": "155",
+            "title": "GND               Ground (0 V)",
+            "page": 22
+        },
+        {
+            "section_number": "156",
+            "title": "GND               Ground (0 V)",
+            "page": 22
+        },
+        {
+            "section_number": "157",
+            "title": "USB3-1-RX_N       USB 3.0 port 1 RX input negative",
+            "page": 22
+        },
+        {
+            "section_number": "158",
+            "title": "HDMI1_TX0_P        Output HDMI1 TX0 positive",
+            "page": 22
+        },
+        {
+            "section_number": "159",
+            "title": "USB3-1-RX_P       USB 3.0 port 1 RX input positive",
+            "page": 22
+        },
+        {
+            "section_number": "160",
+            "title": "HDMI1_TX0_N        Output HDMI1 TX0 negative",
+            "page": 22
+        },
+        {
+            "section_number": "161",
+            "title": "GND               Ground (0 V)",
+            "page": 22
+        },
+        {
+            "section_number": "162",
+            "title": "GND               Ground (0 V)",
+            "page": 22
+        },
+        {
+            "section_number": "163",
+            "title": "USB3-1-DP        USB 3.0 port 1 DP",
+            "page": 22
+        },
+        {
+            "section_number": "164",
+            "title": "HDMI1_CLK_P        Output HDMI1 clock positive",
+            "page": 22
+        },
+        {
+            "section_number": "165",
+            "title": "USB3-1-DM        USB 3.0 port 1 DM",
+            "page": 22
+        },
+        {
+            "section_number": "166",
+            "title": "HDMI1_CLK_N        Output HDMI1 clock negative",
+            "page": 22
+        },
+        {
+            "section_number": "167",
+            "title": "GND               Ground (0 V)",
+            "page": 22
+        },
+        {
+            "section_number": "168",
+            "title": "GND               Ground (0 V)",
+            "page": 22
+        },
+        {
+            "section_number": "169",
+            "title": "USB3-1-TX_N       USB 3.0 Port 1 TX output negative NB AC coupling capacitor included on CM5",
+            "page": 23
+        },
+        {
+            "section_number": "170",
+            "title": "HDMI0_TX2_P        Output HDMI0 TX2 positive",
+            "page": 23
+        },
+        {
+            "section_number": "171",
+            "title": "USB3-1-TX_P       USB 3.0 Port 1 TX output positive NB AC coupling capacitor included on CM5",
+            "page": 23
+        },
+        {
+            "section_number": "172",
+            "title": "HDMI0_TX2_N        Output HDMI0 TX2 negative",
+            "page": 23
+        },
+        {
+            "section_number": "173",
+            "title": "GND               Ground (0 V)",
+            "page": 23
+        },
+        {
+            "section_number": "174",
+            "title": "GND               Ground (0 V)",
+            "page": 23
+        },
+        {
+            "section_number": "175",
+            "title": "MIPI1_D0_N         MIPI1 D0 negative",
+            "page": 23
+        },
+        {
+            "section_number": "176",
+            "title": "HDMI0_TX1_P        Output HDMI0 TX1 positive",
+            "page": 23
+        },
+        {
+            "section_number": "177",
+            "title": "MIPI1_D0_P         MIPI1 D0 positive",
+            "page": 23
+        },
+        {
+            "section_number": "178",
+            "title": "HDMI0_TX1_N        Output HDMI0 TX1 negative",
+            "page": 23
+        },
+        {
+            "section_number": "179",
+            "title": "GND               Ground (0 V)",
+            "page": 23
+        },
+        {
+            "section_number": "180",
+            "title": "GND               Ground (0 V)",
+            "page": 23
+        },
+        {
+            "section_number": "181",
+            "title": "MIPI1_D1_N         MIPI1 D1 negative",
+            "page": 23
+        },
+        {
+            "section_number": "182",
+            "title": "HDMI0_TX0_P        Output HDMI0 TX0 positive",
+            "page": 23
+        },
+        {
+            "section_number": "183",
+            "title": "MIPI1_D1_P         MIPI1 D1 positive",
+            "page": 23
+        },
+        {
+            "section_number": "184",
+            "title": "HDMI0_TX0_N        Output HDMI0 TX0 negative",
+            "page": 23
+        },
+        {
+            "section_number": "185",
+            "title": "GND               Ground (0 V)",
+            "page": 23
+        },
+        {
+            "section_number": "186",
+            "title": "GND               Ground (0 V)",
+            "page": 23
+        },
+        {
+            "section_number": "187",
+            "title": "MIPI1_C_N          MIPI1 clock negative",
+            "page": 23
+        },
+        {
+            "section_number": "188",
+            "title": "HDMI0_CLK_P        Output HDMI0 clock positive",
+            "page": 23
+        },
+        {
+            "section_number": "189",
+            "title": "MIPI1_C_P          MIPI1 clock positive",
+            "page": 23
+        },
+        {
+            "section_number": "190",
+            "title": "HDMI0_CLK_N        Output HDMI0 clock negative",
+            "page": 23
+        },
+        {
+            "section_number": "191",
+            "title": "GND               Ground (0 V)",
+            "page": 23
+        },
+        {
+            "section_number": "192",
+            "title": "GND               Ground (0 V)",
+            "page": 23
+        },
+        {
+            "section_number": "193",
+            "title": "MIPI1_D2_N         MIPI1 D2 negative",
+            "page": 23
+        },
+        {
+            "section_number": "194",
+            "title": "MIPI1_D3_N         MIPI1 D3 negative",
+            "page": 23
+        },
+        {
+            "section_number": "195",
+            "title": "MIPI1_D2_P         MIPI1 D2 positive",
+            "page": 23
+        },
+        {
+            "section_number": "196",
+            "title": "MIPI1_D3_P         MIPI1 D3 positive",
+            "page": 23
+        },
+        {
+            "section_number": "197",
+            "title": "GND               Ground (0 V)",
+            "page": 23
+        },
+        {
+            "section_number": "198",
+            "title": "GND               Ground (0 V)",
+            "page": 23
+        },
+        {
+            "section_number": "4.2.1.",
+            "title": "Pin guidelines",
+            "page": 23
+        },
+        {
+            "section_number": "4.2.2.",
+            "title": "Differential pairs",
+            "page": 24
+        },
+        {
+            "section_number": "4.3.",
+            "title": "Electrical specifications",
+            "page": 26
+        },
+        {
+            "section_number": "4.3.1.",
+            "title": "Absolute maximum ratings",
+            "page": 26
+        },
+        {
+            "section_number": "4.3.2.",
+            "title": "DC characteristics",
+            "page": 26
+        },
+        {
+            "section_number": "4.3.3.",
+            "title": "Current consumption",
+            "page": 27
+        },
+        {
+            "section_number": "4.4.",
+            "title": "Thermal characteristics",
+            "page": 28
+        },
+        {
+            "section_number": "4.5.",
+            "title": "Mean time between failure (MTBF)",
+            "page": 28
+        },
+        {
+            "section_number": "5.",
+            "title": "Troubleshooting",
+            "page": 29
+        },
+        {
+            "section_number": "5.1.",
+            "title": "Hardware power rails",
+            "page": 29
+        },
+        {
+            "section_number": "4.",
+            "title": "Confirm that the voltage rails rise correctly:",
+            "page": 29
+        },
+        {
+            "section_number": "5.2.",
+            "title": "Bootloader firmware",
+            "page": 29
+        },
+        {
+            "section_number": "5.3.",
+            "title": "EEPROM management and firmware updates",
+            "page": 29
+        },
+        {
+            "section_number": "6.",
+            "title": "Ordering information",
+            "page": 30
+        },
+        {
+            "section_number": "6.1.",
+            "title": "Order quantity and packaging",
+            "page": 30
+        },
+        {
+            "section_number": "6.2.",
+            "title": "Part number codes",
+            "page": 30
+        },
+        {
+            "section_number": "6.3.",
+            "title": "Product variants",
+            "page": 30
+        },
+        {
+            "section_number": "2",
+            "title": "GND61",
+            "page": 34
+        },
+        {
+            "section_number": "16",
+            "title": "SYNC_IN        Fan_tacho         Fan tacho input",
+            "page": 35
+        },
+        {
+            "section_number": "19",
+            "title": "Ethernet nLED1  Fan_PWM         Fan PWM output",
+            "page": 35
+        },
+        {
+            "section_number": "99",
+            "title": "Global_EN      PMIC_ENABLE    No external change",
+            "page": 35
+        },
+        {
+            "section_number": "104",
+            "title": "Reserved       PCIE_DET_nWAKE  PCIE nWAKE; pull-up to CM5_3v3 with an 8.2 kΩ",
+            "page": 35
+        },
+        {
+            "section_number": "106",
+            "title": "Reserved       PCIE_PWR_EN      Signals if the PCIe device can be powered up or down; active high",
+            "page": 35
+        },
+        {
+            "section_number": "111",
+            "title": "VDAC_COMP    VBUS_EN          Output to signal USB VBUS should be enabled",
+            "page": 35
+        },
+        {
+            "section_number": "128",
+            "title": "CAM0_D0_N     USB3-0-RX_N     May be P/N swapped",
+            "page": 35
+        },
+        {
+            "section_number": "130",
+            "title": "CAM0_D0_P     USB3-0-RX_P      May be P/N swapped",
+            "page": 35
+        },
+        {
+            "section_number": "134",
+            "title": "CAM0_D1_N     USB3-0-DP       USB 2.0 signal",
+            "page": 35
+        },
+        {
+            "section_number": "136",
+            "title": "CAM0_D1_P     USB3-0-DM       USB 2.0 signal",
+            "page": 35
+        },
+        {
+            "section_number": "140",
+            "title": "CAM0_C_N      USB3-0-TX_N     May be P/N swapped",
+            "page": 35
+        },
+        {
+            "section_number": "142",
+            "title": "CAM0_C_P      USB3-0-TX_P      May be P/N swapped",
+            "page": 35
+        },
+        {
+            "section_number": "157",
+            "title": "DSI0_D0_N      USB3-1-RX_N     May be P/N swapped",
+            "page": 35
+        },
+        {
+            "section_number": "159",
+            "title": "DSI0_D0_P      USB3-1-RX_P      May be P/N swapped",
+            "page": 35
+        },
+        {
+            "section_number": "163",
+            "title": "DSI0_D1_N      USB3-1-DP       USB 2.0 signal",
+            "page": 35
+        },
+        {
+            "section_number": "165",
+            "title": "DSI0_D1_P      USB3-1-DM       USB 2.0 signal",
+            "page": 35
+        },
+        {
+            "section_number": "169",
+            "title": "DSI0_C_N       USB3-1-TX_N     May be P/N swapped",
+            "page": 35
+        },
+        {
+            "section_number": "171",
+            "title": "DSI0_C_P       USB3-1-TX_P      May be P/N swapped",
+            "page": 35
+        },
+        {
+            "section_number": "19",
+            "title": "November, 2026   Clarify the number of available I2C and SPI controllers.",
+            "page": 37
+        },
+        {
+            "section_number": "8",
+            "title": "June, 2026       Add a testpoint diagram. Minor additions and fixes.",
+            "page": 37
+        },
+        {
+            "section_number": "6",
+            "title": "October, 2025      Minor additions and fixes.",
+            "page": 37
+        },
+        {
+            "section_number": "21",
+            "title": "July, 2025        Update to new company format.",
+            "page": 37
+        },
+        {
+            "section_number": "27",
+            "title": "November, 2024    Initial release of Raspberry Pi Compute Module 5 (CM5).",
+            "page": 37
+        }
+    ],
+    "figures": [
+        {
+            "figure_number": 1,
+            "caption": "Figure 1.",
+            "page": 5,
+            "bbox": [
+                70.86614227294922,
+                200.05364990234375,
+                102.49864196777344,
+                208.05364990234375
+            ]
+        },
+        {
+            "figure_number": 2,
+            "caption": "Figure 2.",
+            "page": 8,
+            "bbox": [
+                70.86614227294922,
+                244.69427490234375,
+                102.49864196777344,
+                252.69427490234375
+            ]
+        },
+        {
+            "figure_number": 3,
+            "caption": "Figure 3.",
+            "page": 11,
+            "bbox": [
+                70.86614227294922,
+                530.5598754882812,
+                102.49864196777344,
+                538.5598754882812
+            ]
+        },
+        {
+            "figure_number": 4,
+            "caption": "Figure 4.",
+            "page": 17,
+            "bbox": [
+                70.86614227294922,
+                362.1067810058594,
+                102.49864196777344,
+                370.1067810058594
+            ]
+        },
+        {
+            "figure_number": 5,
+            "caption": "Figure 5.",
+            "page": 34,
+            "bbox": [
+                70.86614227294922,
+                78.55364990234375,
+                102.49864196777344,
+                86.55364990234375
+            ]
+        }
+    ],
+    "rendered_figures": [
+        {
+            "figure_number": 1,
+            "page": 5,
+            "image_path": "D:\\CM5_Technical_Documentation_Assistant\\storage\\figures\\figure_1_page.png"
+        },
+        {
+            "figure_number": 2,
+            "page": 8,
+            "image_path": "D:\\CM5_Technical_Documentation_Assistant\\storage\\figures\\figure_2_page.png"
+        },
+        {
+            "figure_number": 3,
+            "page": 11,
+            "image_path": "D:\\CM5_Technical_Documentation_Assistant\\storage\\figures\\figure_3_page.png"
+        },
+        {
+            "figure_number": 4,
+            "page": 17,
+            "image_path": "D:\\CM5_Technical_Documentation_Assistant\\storage\\figures\\figure_4_page.png"
+        },
+        {
+            "figure_number": 5,
+            "page": 34,
+            "image_path": "D:\\CM5_Technical_Documentation_Assistant\\storage\\figures\\figure_5_page.png"
+        }
+    ],
+    "candidate_table_count": 39
+}
